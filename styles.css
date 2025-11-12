@@ -1,0 +1,495 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  line-height: 1.6;
+}
+
+p {
+  font-size: 16px;
+}
+
+nav {
+  background-color: #33292a;
+  padding: 12px 24px;
+  position: relative;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  font-size: 20px;
+  gap: 80px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ----------------------------------------------------------------------- */
+/* Skrytý checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* Ikona hamburgeru – výchozí stav = skrytá */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: #fff;
+  cursor: pointer;
+  user-select: none;
+  margin-left: auto;
+  width: 30px;
+}
+
+.btn:hover {
+  color: #e9877b;
+}
+
+.max-container {
+  max-width: 990px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  padding: 0 20px;
+}
+
+.hero-title {
+  background-image: url("images-20250627T162959Z-1-001/images/scott-goodwill-y8Ngwq34_Ak-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 40px;
+  font-weight: bold;
+  color: white;
+  font-size: 40px;
+}
+
+.hero-title h1 {
+  max-width: 370px;
+  text-align: right;
+  margin-left: auto;
+}
+
+.hero-title .max-container {
+  flex: 1;
+}
+
+.about-text {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 40px 0;
+  align-items: center;
+}
+
+.about-image {
+  height: auto;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.about-paragraph,
+.about-image {
+  flex-grow: 1;
+  flex-shrink: 1;
+  width: 50%;
+}
+
+.about-paragraph h2 {
+  color: #000;
+  padding-bottom: 20px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.about-paragraph {
+  padding-right: 20px;
+}
+
+.what-we-do {
+  background-color: #33292a;
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.what-we-do h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.what-we-do p {
+  max-width: 800px;
+  margin: 0 auto 80px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.activities {
+  display: flex;
+  justify-content: space-around;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.activity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.activity img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 12px;
+}
+
+.activity h3 {
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-areas:
+    "a b c"
+    "d . e"
+    "f g h";
+  height: 700px;
+  width: 100%;
+  gap: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.container div {
+  border-radius: 5px;
+}
+
+.text-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f2f2;
+}
+.image-1 {
+  background-image: url("images-20250627T162959Z-1-001/images/simon-english-48nerZQCHgo-unsplash.jpg");
+  grid-area: a;
+  background-size: cover;
+}
+.image-2 {
+  background-image: url("images-20250627T162959Z-1-001/images/james-wheeler-ZOA-cqKuJAA-unsplash.jpg");
+  grid-area: b;
+  background-size: cover;
+}
+.image-3 {
+  background-image: url("images-20250627T162959Z-1-001/images/charles-black-F7HGqkkMYAU-unsplash.jpg");
+  grid-area: c;
+  background-size: cover;
+}
+.image-4 {
+  background-image: url("images-20250627T162959Z-1-001/images/holly-mandarich-UVyOfX3v0Ls-unsplash.jpg");
+  grid-area: d;
+  background-size: cover;
+}
+.image-5 {
+  background-image: url("images-20250627T162959Z-1-001/images/patrick-szylar-45bM3XGqnDE-unsplash.jpg");
+  grid-area: e;
+  background-size: cover;
+}
+.image-6 {
+  background-image: url("images-20250627T162959Z-1-001/images/chung-yee-tsang-wqxCKM0R6R8-unsplash.jpg");
+  grid-area: f;
+  background-size: cover;
+}
+.image-7 {
+  background-image: url("images-20250627T162959Z-1-001/images/julian-bialowas-ilkTnuMunP8-unsplash.jpg");
+  grid-area: g;
+  background-size: cover;
+}
+.image-8 {
+  background-image: url("images-20250627T162959Z-1-001/images/matej-drha-rbDzMcJsBkY-unsplash.jpg");
+  grid-area: h;
+  background-size: cover;
+}
+
+.our-trips {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery-grid img,
+.image-grid img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.where {
+  padding: 80px 0;
+  background-color: #644b4f;
+  color: white;
+  text-align: left;
+}
+
+.where-left {
+  flex-grow: 1;
+}
+
+.where-left h2 {
+  font-size: 55px;
+  line-height: 1.2;
+  max-width: 220px;
+}
+
+.where-right {
+  max-width: 650px;
+}
+
+.where-right p {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.where-right .contact-text {
+  margin-bottom: 40px; /* mezera nad tlačítkem */
+}
+
+.where-right button {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #f1f1f1;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  border: 0;
+}
+
+.reviews {
+  padding: 80px 0px;
+  text-align: center;
+}
+
+.reviews-container {
+  flex: 1;
+}
+
+.reviews h2 {
+  text-align: center;
+  font-size: 55px;
+  margin-bottom: 40px;
+}
+
+.reviews-text {
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+  margin-top: 60px;
+}
+
+.review {
+  text-align: center;
+}
+
+.review img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.container-2 {
+  display: grid;
+
+  grid-template-areas:
+    "a b"
+    "c d";
+}
+
+.container-2 img {
+  width: 100%;
+  object-fit: cover;
+  height: 100%;
+  display: block;
+}
+
+.photo-1 {
+  grid-area: a;
+}
+
+.photo-2 {
+  grid-area: b;
+}
+
+.photo-3 {
+  grid-area: c;
+}
+
+.photo-4 {
+  grid-area: d;
+}
+
+footer {
+  background-color: #333333;
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+  font-size: 18px;
+}
+
+footer p {
+  font-size: 10px;
+}
+
+.footer-link {
+  color: #efa69d;
+}
+
+.footer-link:hover {
+  color: white;
+}
+
+/* ----------------------------------------------------------------------- */
+@media (max-width: 992px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: #33292a;
+    width: 100%;
+    padding: 20px 0;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  /* Když je checkbox zaškrtnutý → zobraz menu */
+  #menu-toggle:checked + .menu-icon + ul {
+    display: flex;
+  }
+}
+/* ----------------------------------------------------------------------- */
+
+@media (min-width: 992px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.dark-section .max-container {
+  display: block;
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+  .max-container {
+    max-width: 850px;
+  }
+  .where-right {
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .max-container {
+    display: block;
+  }
+  .hero-title {
+    font-size: 20px;
+  }
+  .hero-title h1 {
+    max-width: 200px;
+  }
+  .about-paragraph,
+  .about-image {
+    width: auto;
+  }
+  .about-paragraph {
+    padding-bottom: 20px;
+  }
+  .activities {
+    display: block;
+  }
+  .activity {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .container {
+    display: block;
+    height: auto;
+  }
+  .container div {
+    height: 250px;
+    margin-bottom: 10px;
+  }
+  .container .text-2 {
+    height: auto;
+    padding-bottom: 10px;
+    padding-top: 10px;
+  }
+  .where-left {
+    padding-bottom: 40px;
+  }
+
+  .where-left h2 {
+    font-size: 25px;
+  }
+
+  .where-right .contact-text {
+    margin-bottom: 60px;
+  }
+  .reviews-grid {
+    display: block;
+  }
+
+  .reviews h2 {
+    font-size: 25px;
+  }
+
+  .reviews-text {
+    padding-bottom: 40px;
+  }
+  .review {
+    padding-bottom: 40px;
+  }
+  .container-2 {
+    display: block;
+  }
+}
